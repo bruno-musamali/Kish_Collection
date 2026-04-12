@@ -37,7 +37,7 @@ function App() {
               className="rounded-lg mb-4"
             />
             <h4 className="text-xl font-semibold">Stylish Sunglasses</h4>
-            <p className="text-gray-600">$29.99</p>
+            <p className="text-gray-600">$2.99</p>
           </div>
 
           <div className="bg-white shadow-md rounded-lg p-4">
@@ -47,7 +47,7 @@ function App() {
               className="rounded-lg mb-4"
             />
             <h4 className="text-xl font-semibold">Luxury Handbag</h4>
-            <p className="text-gray-600">$79.99</p>
+            <p className="text-gray-600">$7.99</p>
           </div>
 
           <div className="bg-white shadow-md rounded-lg p-4">
@@ -57,7 +57,7 @@ function App() {
               className="rounded-lg mb-4"
             />
             <h4 className="text-xl font-semibold">Classic Watch</h4>
-            <p className="text-gray-600">$99.99</p>
+            <p className="text-gray-600">$9.99</p>
           </div>
 
         </div>
